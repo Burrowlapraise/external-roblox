@@ -1,0 +1,7 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.php linguist-language=PHP linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+# bcyy-a8e4
