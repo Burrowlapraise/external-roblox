@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ExternalRoblox": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "wu4a-1dad"
+}
