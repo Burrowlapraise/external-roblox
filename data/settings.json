@@ -1,0 +1,16 @@
+{
+  "build": "tew8-455aac",
+  "stack": [
+    "php",
+    "go",
+    "javascript",
+    "ruby"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 446,
+  "rev": "qd4z-5098"
+}
